@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /yingqiu-workshop/
+
+Sitemap: https://taowuhu.github.io/yingqiu-workshop/sitemap.xml

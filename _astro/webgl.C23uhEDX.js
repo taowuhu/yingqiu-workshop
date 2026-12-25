@@ -1,0 +1,1 @@
+function e(){try{let e=document.createElement(`canvas`).getContext(`webgl2`);return e?.getExtension(`WEBGL_lose_context`)?.loseContext(),!!e}catch{return!1}}export{e as t};
